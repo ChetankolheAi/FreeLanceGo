@@ -74,7 +74,7 @@ function ClientNavbar() {
   return (
     <nav className="fixed left-0 top-0 z-[9999] flex w-full justify-center px-2 py-3">
 
-      <div className="relative flex w-full max-w-[1100px] items-center justify-between rounded-xl border border-white/10 bg-[#101225]/90 px-3 py-3 shadow-lg shadow-black/20 backdrop-blur-xl lg:px-5">
+      <div className="relative flex w-full max-w-[1100px] items-center justify-between rounded-[5px] border border-white/10 bg-[#101225]/90 px-3 py-3 shadow-lg shadow-black/20 backdrop-blur-xl lg:px-5">
 
         {/* LOGO */}
         <Link

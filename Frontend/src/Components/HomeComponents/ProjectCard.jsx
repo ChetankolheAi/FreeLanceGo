@@ -11,10 +11,10 @@ function ProjectCard({
   onBid,
 }) {
   return (
-    <div className="group relative flex h-[350px] w-[280px] mt-1 shrink-0 snap-start flex-col justify-between overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] p-5 backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-blue-500/50 hover:bg-blue-500/[0.06]">
+    <div className="group relative flex h-[350px] w-[280px] mt-1 shrink-0 snap-start flex-col justify-between overflow-hidden border rounded-2xl border-white/[0.12] bg-gradient-to-br from-blue-900/40 via-black/95 to-blue-900/60 p-5 shadow-[0_8px_30px_rgba(0,0,0,0.5)] backdrop-blur-2xl transition-all duration-300 hover:-translate-y-1.5 hover:border-white/25 hover:shadow-[0_15px_40px_rgba(255,255,255,0.08)]">
 
       {/* Blue Glow */}
-      <div className="absolute -right-12 -top-12 h-36 w-36 rounded-full bg-blue-600/20 blur-3xl" />
+      <div className="absolute -right-12 -top-12 h-36 w-36 rounded-full bg-blue-600/20 blur-3xl " />
 
       <div className="relative">
 

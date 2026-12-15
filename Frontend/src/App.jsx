@@ -4,8 +4,8 @@ import Home from "./Components/HomeComponents/Home";
 import Login from "./Pages/Login";
 import Register from "./Pages/Register";
 
-// import Navbar from "./Components/Navbar";
-import FreelancerNavbar from "./Components/Freelancer/FreelancerNavbar";
+import Navbar from "./Components/Navbar";
+//import FreelancerNavbar from "./Components/Freelancer/FreelancerNavbar";
 //import ClientNavbar from "./Components/Client/ManagePages/ClientNavbar";
 
 import Footer from "./Components/Footer";
@@ -36,8 +36,8 @@ import EditFreelancerProfile from "./Components/Freelancer/EditFreelancerProfile
 function App() {
   return (
     <BrowserRouter>
-      {/* <Navbar /> */}
-    <FreelancerNavbar/>
+      <Navbar />
+    {/* <FreelancerNavbar/> */}
     {/* <ClientNavbar/> */}
       <Routes>
         <Route path="/" element={<Home />} />

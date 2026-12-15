@@ -58,7 +58,7 @@ function ClientReviews() {
         </p>
 
         <h2 className="mt-2 text-2xl font-bold text-white">
-          Client <span className="text-blue-400">Reviews</span>
+          Client <span className="bg-gradient-to-r from-blue-400 via-blue-500 to-indigo-500 bg-clip-text text-transparent">Reviews</span>
         </h2>
 
         <p className="mt-2 text-xs text-gray-400">
@@ -72,7 +72,7 @@ function ClientReviews() {
         {reviews.map((review) => (
           <div
             key={review.initials}
-            className="group relative flex h-[190px] w-[280px] min-w-[280px] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-xl border border-blue-400/15 bg-[#101a35]/70 p-4 backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-blue-400/40 hover:bg-[#142044]"
+            className="group relative flex h-full w-[340px] min-w-[280px] shrink-0 snap-start flex-col justify-between overflow-hidden border rounded-2xl border-white/[0.12] bg-gradient-to-br from-blue-900/40 via-black/95 to-blue-900/60 p-5 shadow-[0_8px_30px_rgba(0,0,0,0.5)] backdrop-blur-2xl transition-all duration-300 hover:-translate-y-1.5 hover:border-white/25 hover:shadow-[0_15px_40px_rgba(255,255,255,0.08)] font-outfit"
           >
 
             {/* Subtle Glow */}
@@ -81,7 +81,7 @@ function ClientReviews() {
             <div className="relative">
 
               {/* Gold Stars */}
-              <div className="mb-2 flex gap-1 text-xs text-amber-400">
+              <div className="mb-1 flex gap-1 text-[20px] text-amber-400">
                 {"★".repeat(review.rating)}
               </div>
 
@@ -105,7 +105,7 @@ function ClientReviews() {
               </div>
 
               <div>
-                <p className="text-[11px] font-semibold text-white">
+                <p className="text-[11px] font-semibold text-white font-outfit1">
                   {review.name}
                 </p>
 

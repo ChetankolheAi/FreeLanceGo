@@ -5,6 +5,7 @@ import Laptop from "./img/laptop.png";
 import Mobile from "./img/Mobile.png";
 import AIMatchingBanner from "./AIMatchingBanner";
 import Contact from "../../Pages/Contact";
+import FeaturedFreelancers from "./FeaturedFreelancers";
 function Home() {
   const projects = [
     {
@@ -210,6 +211,7 @@ function Home() {
           </a>
         </div>
       </section>
+      <FeaturedFreelancers/>
       <ClientReview />
       <AIMatchingBanner />
       <Contact />
