@@ -32,6 +32,7 @@ import ClientProposals from "./Components/Client/ClientProposals";
 import ClientProfile from "./Components/Client/ManageProfile/ClientProfile";
 import MyProjects from "./Components/Freelancer/MyProjects";
 import AllContracts from "./Components/Freelancer/AllContracts";
+import EditFreelancerProfile from "./Components/Freelancer/EditFreelancerProfile";
 function App() {
   return (
     <BrowserRouter>
@@ -55,6 +56,7 @@ function App() {
         <Route path="/freelancer/proposals" element={<MyProposals />} />
         <Route path="/freelancer/all-projects" element={<MyProjects />} />
         <Route path="/freelancer/all-contracts" element={<AllContracts />} />
+        <Route path="/freelancer/edit-profile" element={<EditFreelancerProfile />} />
         
         <Route path="/client/dashboard" element={<ClientDashboard/>} />
         <Route path="/client/browse-freelancer" element={<BrowseFreelancers/>} />

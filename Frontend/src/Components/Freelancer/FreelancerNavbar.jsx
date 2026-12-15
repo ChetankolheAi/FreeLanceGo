@@ -75,7 +75,7 @@ function FreelancerNavbar() {
 
         {/* LOGO */}
         <Link
-          to="/freelancer/dashboard"
+          to="/"
           onClick={closeMenus}
           className="shrink-0 text-xl font-bold tracking-tight text-white"
         >
