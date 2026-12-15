@@ -31,6 +31,12 @@ body {
   font-weight: 500;
   font-style: normal;
 }
+.font-outfit1 {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
 
 .font-poppins {
   font-family: 'Poppins', sans-serif;
